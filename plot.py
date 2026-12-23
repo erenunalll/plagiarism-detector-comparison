@@ -18,5 +18,5 @@ plt.legend()
 plt.grid(True)
 
 plt.tight_layout()
-plt.savefig("plot.png")
+plt.savefig("plot/plot.png")
 plt.show()
