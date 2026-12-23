@@ -1,0 +1,72 @@
+Expected result for the practice set (accuracy run)
+main_doc.txt has 60 sentences; 40 of them are copied from 8 documents. All other documents: 0.0%.
+
+1) document61.txt   similarity 20.0%   (12 of 60 sentences)
+   "I hope that the findings from this report will serve as a springboard for needed reforms at all levels of education."
+   "I hope that the findings from this report will serve as a springboard for needed reforms at all levels of education."
+   "It is essential that the new Administration and the Congress continue this program to ensure complete eradication of the debilitating malnutrition witnessed and documented among thousands of children in the 1960's."
+   "It is essential that the new Administration and the Congress continue this program to ensure complete eradication of the debilitating malnutrition witnessed and documented among thousands of children in the 1960's."
+   "The Department has made strides to cut red tape and paperwork and thereby to make the flow of Federal dollars to school districts and institutions of higher education more efficient."
+   "The Department has made strides to cut red tape and paperwork and thereby to make the flow of Federal dollars to school districts and institutions of higher education more efficient."
+   "First, we must deal aggressively with the supplies of illegal drugs at their source, through joint crop destruction programs with foreign nations and increased law enforcement and border interdiction."
+   "First, we must deal aggressively with the supplies of illegal drugs at their source, through joint crop destruction programs with foreign nations and increased law enforcement and border interdiction."
+   "My budget requests have been particularly sensitive to the needs of special populations like minorities, women, the educationally and economically disadvantaged, the handicapped, and students with limited English-speaking ability."
+   "My budget requests have been particularly sensitive to the needs of special populations like minorities, women, the educationally and economically disadvantaged, the handicapped, and students with limited English-speaking ability."
+   ... and 7 more pairs (see answer_key.csv)
+2) document34.txt   similarity 13.3%   (8 of 60 sentences)
+   "Thus, we in the free world are moving steadily toward unity and cooperation, in the teeth of that old Bolshevik prophecy, and at the very time when extraordinary rumbles of discord can be heard across the Iron Curtain."
+   "Thus, we in the free world are moving steadily toward unity and cooperation, in the teeth of that old Bolshevik prophecy, and at the very time when extraordinary rumbles of discord can be heard across the Iron Curtain."
+   "The views of their governments may sometimes very be different from ours-but events in Africa, the Middle East, and Eastern Europe teach us never to write off any nation as lost to the Communists."
+   "The views of their governments may sometimes be very different from ours-but events in Africa, the Middle East, and Eastern Europe teach us never to write off any nation as lost to the Communists."   [edited: swapped "be" and "very"]
+   "The people of the Dominican Republic, with our firm encouragement and help, and those of our sister Republics of this Hemisphere, are safely passing through the treacherous course from dictatorship through disorder towards democracy."
+   "The people of the Dominican Republic, with our firm encouragement and help, and those of our sister Republics of this Hemisphere, are safely passing through the treacherous course from dictatorship through disorder towards democracy."
+   "In the past year, for example, we have urged a neutral and independent Laos-regained there a common policy with our major allies-and insisted that a cease-fire precede negotiations."
+   "In the past year, for example, we have urged a neutral and independent Laos-regained there a common policy with our major allies-and insisted that a cease-fire precede negotiations."
+   "As its common undertakings grow at an ever-increasing pace, we are, and increasingly will be, partners in aid, trade, defense, diplomacy, and monetary affairs."
+   "As its common undertakings grow at an ever-increasing pace, we are, and increasingly will be, partners in aid, trade, defense, diplomacy, and monetary affairs."
+   ... and 3 more pairs (see answer_key.csv)
+3) document187.txt   similarity 10.0%   (6 of 60 sentences)
+   "Late in 1981 we sank into the present recession, largely because continued high interest rates hurt the auto industry and construction."
+   "Late in 1981 we sank into the present recession, largely because continued high interest rates hurt the auto industry and construction."
+   "If we had not acted as we did, things would be far worse for all Americans than they are today."
+   "If we had not acted as we did, things would be far worse for all Americans than they are today."
+   "Government's response to these recessions was to pump up the money supply and increase spending."
+   "Government's response to these recessions was to pump up the money supply and increase spending."
+   "CONCLUSION We have support in the world for our purposes of national independence and individual human dignity."
+   "CONCLUSION We have new support in the world for our purposes of national independence and individual human dignity."   [edited: deleted "new"]
+   "We have an economic program in place, completely different from the artificial quick fixes of the past."
+   "We have an economic program in place, completely different from the artificial quick fixes of the past."
+   ... and 1 more pairs (see answer_key.csv)
+4) document55.txt   similarity 8.3%   (5 of 60 sentences)
+   "The doubters would have us turn back the clock with tax increases that would offset the personal tax rate reductions already passed by this Congress."
+   "The doubters would have us turn back the clock with tax increases that would offset the personal tax rate reductions already passed by this Congress."
+   "I will seek no tax increases this year, and I have no intention of retreating from our basic program of tax relief."
+   "I will seek no tax increases this year, and I have no intention of retreating from our basic program of tax relief."
+   "The policies we have in place will reduce the deficit steadily, surely, and in time, completely."
+   "The policies we have in place will reduce the deficit steadily, surely, and in time, completely."
+   "And that is why I can report to you tonight certainly that in the near future the state of the Union and the economy will be better-much better-if we the strength to continue on the course that we've charted."
+   "And that is why I can report to you tonight that in the near future the state of the Union and the economy will be better-much better-if we summon the strength to continue on the course that we've charted."   [edited: deleted "summon"; inserted "certainly"]
+   "Together we've begun to mobilize the private sector, not to duplicate wasteful and discredited government programs, but to bring thousands of Americans into a volunteer effort to help solve many of America's social problems."
+   "Together we've begun to mobilize the private sector, not to duplicate wasteful and discredited government programs, but to bring thousands of Americans into a volunteer effort to help solve many of America's social problems."
+5) document153.txt   similarity 6.7%   (4 of 60 sentences)
+   "Lower interest rates have made it easier for businesses to borrow and to invest and to create new jobs."
+   "Lower interest rates have made it easier for businesses to borrow and to invest and to create new jobs."
+   "I have said before, and let me say again, many good ideas have come out of our negotiations."
+   "I have said before, and let me say again, many good ideas have come out of our negotiations."
+   "I have learned a lot about the way both Republicans and Democrats view the debate before us."
+   "I have learned a lot about the way both Republicans and Democrats view the debate before us."
+   "There is now bipartisan agreement that permanent deficit spending should come to an end."
+   "There is now broad bipartisan agreement that permanent deficit spending must come to an end."   [edited: replaced "must" with "should"; deleted "broad"]
+6) document135.txt   similarity 3.3%   (2 of 60 sentences)
+   "We are trying to promote harmony in those parts of the world where major differences exist among other nations and threaten international peace."
+   "We are trying to promote harmony in those parts of the world where major differences exist among other nations and threaten international peace."
+   "The leaders of the world, even our ideological adversaries, now see that their attitude toward fundamental human rights affects their standing in the international community, and it affects their relations with the United States."
+   "The leaders of the world, even our ideological adversaries, now see that their attitude toward fundamental human rights affects their standing in the international community, and it affects their relations with the United States."
+7) document194.txt   similarity 3.3%   (2 of 60 sentences)
+   "Our hope that all of this will someday happen rests on the conviction that we, the American people and our allies, will and are going to see Vietnam through to an honorable peace."
+   "Our hope that all of this will someday happen rests on the conviction that we, the American people and our allies, will and are going to see Vietnam through to an honorable peace."
+   "We will support all initiatives appropriate by the United Nations, and others, which can bring the several parties together for unconditional discussions of peace-anywhere, any time."
+   "We will support all appropriate initiatives by the United Nations, and others, which can bring the several parties together for unconditional discussions of peace-anywhere, any time."   [edited: swapped "appropriate" and "initiatives"]
+8) document88.txt   similarity 1.7%   (1 of 60 sentences)
+   "Bringing health costs in line with inflation would do more for the private sector in this country than any tax cut we could give and any spending program we could promote."
+   "Bringing health costs in line with inflation would do more for the private sector in this country than any tax cut we could give and any spending program we could promote."
